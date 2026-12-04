@@ -1,0 +1,115 @@
+{
+  "job": {
+    "files": [],
+    "cyclelog_rows": [
+      {
+        "machine_name": "Coupling & Check Test 1",
+        "machine_id": 125,
+        "show": true,
+        "timestamp": "15-10-2026 00:01:19",
+        "operator_name": null,
+        "result": "FAIL",
+        "id": "44995B3F1EF6",
+        "record_id": "125:44995B3F1EF6:20261015000119",
+        "comments": "",
+        "failure_reason": "Filename indicates FAIL; no explicit failed test item was parsed.",
+        "source": null
+      }
+    ],
+    "cycledata_rows": [
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 2 Check software / software comparison 1",
+        "value": "{\"measured\":\"successfully matched\",\"min\":\"Expected: successfully matched\",\"max\":\"Expected: successfully matched\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:30\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 2 Check software / software comparison 2",
+        "value": "{\"measured\":\"successfully matched\",\"min\":\"Expected: successfully matched\",\"max\":\"Expected: successfully matched\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:30\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 4 Check WIFI / matched comparison 1",
+        "value": "{\"measured\":\"successfully matched\",\"min\":\"Expected: successfully matched\",\"max\":\"Expected: successfully matched\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:39\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 4 Check WIFI / matched comparison 2",
+        "value": "{\"measured\":\"successfully matched\",\"min\":\"Expected: successfully matched\",\"max\":\"Expected: successfully matched\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:39\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 4 Check WIFI / matched comparison 3",
+        "value": "{\"measured\":\"successfully matched\",\"min\":\"Expected: successfully matched\",\"max\":\"Expected: successfully matched\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:39\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 4 Check WIFI / matched comparison 4",
+        "value": "{\"measured\":\"successfully matched\",\"min\":\"Expected: successfully matched\",\"max\":\"Expected: successfully matched\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:39\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 5 Check BOB / matched comparison 1",
+        "value": "{\"measured\":\"successfully matched\",\"min\":\"Expected: successfully matched\",\"max\":\"Expected: successfully matched\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:40\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 6 Check RX fixed value / RxPower",
+        "value": "{\"measured\":\"-40.00\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:40\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 7 Optical power test / optical measurement 1",
+        "value": "{\"measured\":\"2.58 dBm\",\"min\":\"0.5 dBm\",\"max\":\"5 dBm\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:40\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 7 Optical power test / optical measurement 2",
+        "value": "{\"measured\":\"-70 dBm\",\"min\":\"-100 dBm\",\"max\":\"-45 dBm\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:40\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 8 5G NFT test / 5180 MHz antenna 1 power",
+        "value": "{\"measured\":\"21.16 dBm\",\"min\":\"17\",\"max\":\"29\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:45\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Step 8 5G NFT test / 5180 MHz antenna 2 power",
+        "value": "{\"measured\":\"23.20 dBm\",\"min\":\"17\",\"max\":\"29\",\"result\":\"PASS\",\"time\":\"15-10-2026 00:01:45\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "125:44995B3F1EF6:20261015000119",
+        "parameter": "Device SerialNumber",
+        "value": "GNXSD6922CF2",
+        "show": true
+      }
+    ],
+    "child_produces": []
+  },
+  "_meta": {
+    "source_file": "C:\\Users\\sidhant.dabas\\Desktop\\Rapidise Insights\\data\\logs\\fail_data_r&d\\coupling\\FAIL\\44995B3F1EF6_1_20261015000158_FAIL.log",
+    "source_size": 45863,
+    "source_mtime": "2026-10-29T09:36:47.991968+05:30",
+    "parser_key": "coupling",
+    "parser_version": "1.0.1",
+    "parsed_at": "2026-12-02T14:11:48.638549+05:30",
+    "raw_id": "44995B3F1EF6",
+    "encoding": "utf-8-sig",
+    "warnings": [
+      "Ping login and Button test results are unresolved and were not assigned PASS or FAIL.",
+      "Step 2 Check software: expected three comparison outcomes; found 2."
+    ]
+  }
+}
