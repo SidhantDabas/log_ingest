@@ -1,9 +1,41 @@
-﻿__pycache__/
+﻿# Local and generated data must never enter the parser repository.
+/data/
+**/data/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.jsonl
+
+# Python environments, caches, build output, and editor files.
+.venv/
+venv/
+__pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-*.log
-*.jsonl
-*.sqlite3*
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+
+# Superseded CSV parser implementation and its tests. Kept locally for reference;
+# the supported pipeline is log_ingest/json_* with log_ingest/json_parsers.
+/log_ingest/cli.py
+/log_ingest/chinese_to_english.py
+/log_ingest/schema.py
+/log_ingest/text.py
+/log_ingest/parsers/
+/tests/test_amayaos_parsers.py
+/tests/test_efuse_parser.py
+
+# Workspace material unrelated to the standalone log-ingestion application.
+/mes_production/
+/notebooks/
+/plot/
+/Test/
+/docs/
+/config/2026-11.json
 
