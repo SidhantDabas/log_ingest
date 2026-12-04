@@ -1,0 +1,318 @@
+{
+  "job": {
+    "files": [],
+    "cyclelog_rows": [
+      {
+        "machine_name": "BOB Calibration & Test 1",
+        "machine_id": 122,
+        "show": true,
+        "timestamp": "01-09-2026 16:31:34",
+        "operator_name": null,
+        "result": "PASS",
+        "id": "44995B00C300",
+        "record_id": "122:44995B00C300:20260901163134",
+        "comments": "",
+        "failure_reason": "",
+        "source": null
+      }
+    ],
+    "cycledata_rows": [
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 0 Initialize Test Settings / result",
+        "value": "{\"measured\":\"completed\",\"min\":\"Expected: completed\",\"max\":\"Expected: completed\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:31:34\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 1 RxPo calibration / RxPo",
+        "value": "{\"measured\":\"-10 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:31:50\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 1 RxPo calibration / RxAD",
+        "value": "{\"measured\":\"3\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:31:50\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 1 RxPo calibration / RxPo",
+        "value": "{\"measured\":\"-20 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:31:50\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 1 RxPo calibration / RxAD",
+        "value": "{\"measured\":\"2\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:31:50\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 1 RxPo calibration / RxPo",
+        "value": "{\"measured\":\"-30 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:31:50\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 1 RxPo calibration / RxAD",
+        "value": "{\"measured\":\"1\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:31:50\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 2 RxLos debugging / attenuation",
+        "value": "{\"measured\":\"-20 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:31:57\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / TargetPo",
+        "value": "{\"measured\":\"2.40\",\"min\":\"Expected: 2.40\",\"max\":\"Expected: 2.40\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / IAV",
+        "value": "{\"measured\":\"800\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / Po",
+        "value": "{\"measured\":\"-1.61 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / IAV",
+        "value": "{\"measured\":\"1200\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / Po",
+        "value": "{\"measured\":\"2.07 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / IAV",
+        "value": "{\"measured\":\"1600\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / Po",
+        "value": "{\"measured\":\"3.99 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / IAV",
+        "value": "{\"measured\":\"1200\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / Po",
+        "value": "{\"measured\":\"2.03 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / IAV",
+        "value": "{\"measured\":\"1400\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / Po",
+        "value": "{\"measured\":\"3.14 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / IAV",
+        "value": "{\"measured\":\"1300\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / Po",
+        "value": "{\"measured\":\"2.63 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / IAV",
+        "value": "{\"measured\":\"1250\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 3 TxPo debugging / Po",
+        "value": "{\"measured\":\"2.36 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:06\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / CurrTxPo",
+        "value": "{\"measured\":\"2.38 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / TargetEr",
+        "value": "{\"measured\":\"12.50 dB\",\"min\":\"Expected: 12.50 dB\",\"max\":\"Expected: 12.50 dB\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / BiasCurr",
+        "value": "{\"measured\":\"10.3\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / ModCurr",
+        "value": "{\"measured\":\"33.4\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / MODDA",
+        "value": "{\"measured\":\"1500\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / Er",
+        "value": "{\"measured\":\"10.90 dB\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / BiasCurr",
+        "value": "{\"measured\":\"9.9\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / ModCurr",
+        "value": "{\"measured\":\"34.5\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / MODDA",
+        "value": "{\"measured\":\"1560\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / Er",
+        "value": "{\"measured\":\"11.50 dB\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / BiasCurr",
+        "value": "{\"measured\":\"9.5\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / ModCurr",
+        "value": "{\"measured\":\"35.3\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / MODDA",
+        "value": "{\"measured\":\"1580\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / Er",
+        "value": "{\"measured\":\"12.40 dB\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / MODDA",
+        "value": "{\"measured\":\"1580\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / Po",
+        "value": "{\"measured\":\"2.36 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 4 TxEr debugging (and testing Margin) / Er",
+        "value": "{\"measured\":\"12.40 dB\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:16\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 5 TxPo calibration / result",
+        "value": "{\"measured\":\"completed\",\"min\":\"Expected: completed\",\"max\":\"Expected: completed\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:17\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 6 sensitivity test / Receiving sensitivity",
+        "value": "{\"measured\":\"<= -29.0 dBm\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:23\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 8 Temp DDM Test / Temp DDM",
+        "value": "{\"measured\":\"35.9\",\"min\":\"20.0\",\"max\":\"60.0\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:23\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 9 Vcc DDM testing / Vcc DDM",
+        "value": "{\"measured\":\"3.3\",\"min\":\"3\",\"max\":\"3.5\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:24\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 10 RxDDM test / Rx Power raw code",
+        "value": "{\"measured\":\"01618\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:33\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 10 RxDDM test / Rx Power raw code",
+        "value": "{\"measured\":\"00306\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:33\"}",
+        "show": true
+      },
+      {
+        "cyclog_id": "122:44995B00C300:20260901163134",
+        "parameter": "Step 10 RxDDM test / Rx Power raw code",
+        "value": "{\"measured\":\"00020\",\"min\":\"\",\"max\":\"\",\"result\":\"PASS\",\"time\":\"01-09-2026 16:32:33\"}",
+        "show": true
+      }
+    ],
+    "child_produces": []
+  },
+  "_meta": {
+    "source_file": "C:\\Users\\sidhant.dabas\\Desktop\\Rapidise Insights\\data\\logs\\fail_data_r&d\\bob cali\\LOG\\20260901\\20260901_163134_2_44995B00C300_Pass_.log",
+    "source_size": 82465,
+    "source_mtime": "2026-10-29T09:45:35.764965+05:30",
+    "parser_key": "bob_cali",
+    "parser_version": "1.0.0",
+    "parsed_at": "2026-12-02T14:03:14.912610+05:30",
+    "raw_id": "44995B00C300",
+    "encoding": "utf-8-sig",
+    "warnings": [
+      "Cycledata times are estimated step-end timestamps derived from cumulative Time consumption values."
+    ]
+  }
+}
